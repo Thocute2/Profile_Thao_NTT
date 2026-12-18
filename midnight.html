@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Thi Thu Thao | Senior IT Business Analyst</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#faf6ee;color:#351f23;font:16px/1.6 'Segoe UI',Arial,sans-serif;--wine:#802e40;--rule:#dacdc0}header,main,footer{width:min(1100px,88%);margin:auto}header,nav,.actions,footer,.contacts{display:flex;align-items:center;gap:30px}header,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--rule)}a{color:inherit;text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}nav,.btn{font-size:14px;font-weight:600}.brand{font:italic bold 29px Georgia;color:var(--wine);letter-spacing:-2px}.btn{display:inline-flex;align-items:center;gap:18px;padding:12px 22px;border-radius:30px;border:1px solid var(--wine);color:var(--wine)}.fill,.btn:hover{background:var(--wine);color:white}.fill:hover{background:#57182a}.hero{display:grid;grid-template-columns:58% 42%;align-items:center;padding:66px 0 74px}.label,dt{font:bold 12px/1.6 'Segoe UI',sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--wine)}.label:before{content:'';display:inline-block;width:35px;border-top:1px solid;vertical-align:middle;margin-right:13px}h1,h2,h3{font:normal 48px/1.08 Georgia,serif;letter-spacing:-.045em;margin:18px 0}h1{font-size:clamp(68px,8vw,108px);line-height:.98}em{color:var(--wine)}p,dd{color:#605051}.intro{max-width:500px;font-size:18px;margin:25px 0 30px}.actions{gap:14px;flex-wrap:wrap}figure{width:76%;margin:0 auto;position:relative}figure img{width:100%;display:block;border-radius:50% 50% 3px 3px / 38% 38% 3px 3px}figure:before{content:'';position:absolute;inset:-13px -13px 13px 13px;border:1px solid #b3814b;border-radius:inherit;z-index:-1}figure{border-radius:50% 50% 3px 3px / 38% 38% 3px 3px}.seal{position:absolute;bottom:6%;left:-16%;width:36%;transform:rotate(-14deg)}section{border-top:1px solid var(--rule);padding:60px 0}.hero{border:0}.split{display:grid;grid-template-columns:36% 1fr;gap:6%}details{border-bottom:1px solid var(--rule);padding:20px 0}details:first-child{padding-top:0}summary{cursor:pointer;list-style:none;font:26px Georgia}summary:after{content:'+';float:right;color:var(--wine)}details[open] summary:after{content:'−'}summary::-webkit-details-marker{display:none}dt{letter-spacing:1px;margin-top:18px}dd{margin:4px 0}article{margin-bottom:30px}h3{font-size:26px;margin:6px 0}article p{margin:6px 0}small{color:var(--wine)}footer{padding:38px 0;flex-wrap:wrap}.contacts{flex-wrap:wrap}.print{display:none}
+@media(max-width:800px){.hero,.split{grid-template-columns:100%;gap:28px}.hero{padding:40px 0}figure{width:min(70%,310px);margin-top:20px}h1{font-size:clamp(52px,13vw,82px)}h2{font-size:40px}.btn{padding:10px 15px;gap:8px}.intro{font-size:16px}section{padding:38px 0}.contacts{gap:12px}.label{letter-spacing:1.3px}summary{font-size:22px}}
+@page{size:A4;margin:15mm 17mm}
+@media print{header,figure,.actions,#work,#sample,footer,.label:before,br.screen{display:none}.print{display:block}body{background:white;font:10.5pt/1.38 Arial;color:#222}main{width:100%}.hero,.split{display:block;padding:0}h1{font:bold 26pt Arial;letter-spacing:-1px;margin:0 0 3pt}em{font-style:normal;color:inherit}.hero .label{font-size:12pt;letter-spacing:1px}.hero div:first-child{display:flex;flex-direction:column}h1{order:-1}.intro{font:inherit;margin:8pt 0;max-width:none}section{padding:0;border:0}h2{display:none}.label{font-size:11pt;letter-spacing:1px}section .label{border-bottom:1px solid #aaa;margin:6pt 0}article{break-inside:avoid;margin:0 0 8pt}article p{margin:2pt 0}h3{font:bold 11pt Arial;letter-spacing:0;margin:0}small{float:right;font-size:10pt}p{color:#222}}
+
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:32px 0 24px}
+.ai-card{padding:24px;background:#f2eade;border-radius:12px}
+.ai-card svg{width:30px;height:30px;color:var(--wine)}
+.ai-card h3{font-size:24px;margin:12px 0;letter-spacing:-.03em}
+.ai-card p{margin:0;font-size:15px}
+#sample details{padding:0;border:none}
+#sample summary{width:fit-content;margin:auto;font:600 15px 'Segoe UI',sans-serif}
+#sample summary:after{content:none}
+#sample details:not([open]) .less,#sample details[open] .more{display:none}
+.ai-list{display:grid;grid-template-columns:1fr 1fr;gap:0 38px;margin:15px 0 0;padding:0;list-style:none}
+.ai-list li{border-bottom:1px solid var(--rule);padding:16px 0}
+.ai-list strong{color:var(--wine)}
+.ai-list p{margin:4px 0}
+@media(max-width:950px){.ai-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.ai-grid,.ai-list{grid-template-columns:1fr}.ai-card{padding:18px}.ai-card h3{font-size:22px}}
+@media screen{
+  html{scroll-padding-top:96px}
+  header{position:sticky;top:0;z-index:10;background:#faf6ee}
+}
+@media screen and (max-width:800px){
+  html{scroll-padding-top:102px}
+  header{flex-wrap:wrap;gap:10px;padding:12px 0}
+  header .brand{font-size:25px}
+  header .btn{padding:7px 12px;font-size:13px}
+  header nav{display:flex;order:3;width:100%;justify-content:space-between;gap:6px;font-size:13px}
+}
+#projects-title{margin-bottom:10px}
+.project-intro{font-size:14px;line-height:1.6;max-width:760px;margin:0;text-wrap:pretty}
+.projects{margin-top:24px;border-top:1px solid var(--wine)}
+.projects details{padding:0}
+.projects summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 14px;font:normal 27px/1.2 Georgia;letter-spacing:-.025em}
+.projects summary small{display:block;font:15px/1.5 'Segoe UI',Arial,sans-serif;color:#605051;letter-spacing:0;margin-top:6px}
+.projects summary:after{flex:none;display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--rule);border-radius:50%;font:22px Arial}
+.projects summary:hover,.projects details[open]{background:#f2eade}
+.projects details[open] summary:after,.projects summary:hover:after{color:white;background:var(--wine)}
+.projects ul{margin:0;padding:0 60px 24px 36px;max-width:940px;color:#534246}
+.projects li+li{margin-top:8px}
+.projects li::marker{color:var(--wine)}
+@media(max-width:620px){.projects summary{font-size:22px;gap:10px;padding:18px 8px}.projects summary small{font-size:14px}.projects ul{padding:0 12px 18px 28px}#projects-title{font-size:clamp(30px,8.6vw,40px)}}
+
+.skill-set p{margin:0 0 12px}
+.skill-set b{color:#351f23}
+.skill-set .label{margin:22px 0 12px}
+.skill-set .label:before{display:none}
+@media print{.skill-set p,.skill-set .label{margin:2pt 0}}
+
+@media screen{
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);--wine:var(--accent);--rule:var(--line)}
+header{background:var(--bg)}
+p,dd,.projects ul,.projects summary small{color:var(--sub)}
+.skill-set b{color:var(--ink)}
+figure:before,.seal{display:none}
+figure,figure img{border-radius:0}
+.btn.fill,.btn:hover,.projects details[open] summary:after,.projects summary:hover:after{background:var(--accent);color:var(--on)}
+.btn:hover{filter:brightness(.92)}
+.ai-card,.projects summary:hover,.projects details[open]{background:var(--panel)}
+.projects summary{font-size:clamp(21px,2.2vw,27px)}
+h1,h2,h3,summary,.label{overflow-wrap:anywhere}
+header .brand,footer .brand{letter-spacing:-1.4px}
+#experience article:last-child{margin-bottom:0}
+#sample summary.btn{display:flex}
+@media(max-width:800px){.hero{gap:38px}.hero .label{letter-spacing:1px}.intro{margin:20px 0}.btn{font-size:13px;padding:10px 12px}.actions{gap:9px}}
+}
+
+@media screen{
+:root{--bg:#0a1420;--ink:#f3f8ff;--accent:#62e1cd;--sub:#b2c4d5;--line:#2a3c4d;--panel:#101f30;--on:#081824}
+header{background:#0a1420f5;backdrop-filter:blur(16px)}
+.brand,h1,h2,h3,.projects summary{font-family:'Segoe UI',Arial,sans-serif;font-style:normal;font-weight:650}
+.brand{color:var(--ink);font-size:24px}
+.brand:before{content:'';display:inline-block;width:.62em;height:.62em;transform:rotate(45deg);margin-right:.55em;background:var(--accent);box-shadow:4px -4px 0 #27615f}
+em{font-style:normal}
+.label{font-family:Consolas,monospace}
+.label:before{width:7px;height:7px;background:currentColor;box-shadow:0 0 14px #62e1cd88;border:none;border-radius:50%}
+.btn,.ai-card{border-radius:7px}
+h1{font-size:clamp(60px,7.5vw,99px);letter-spacing:-.066em;line-height:1.04}
+.hero{position:relative;padding:88px 0;isolation:isolate}
+.hero:before{content:'';position:absolute;inset:0 -4%;background:linear-gradient(#88cee014 1px,transparent 1px),linear-gradient(90deg,#88cee014 1px,transparent 1px),radial-gradient(ellipse,#154f5880,transparent 70%);background-size:38px 38px,38px 38px,100% 100%;mask-image:radial-gradient(ellipse 40% 65% at 76% 50%,black,transparent);z-index:-1}
+figure{width:96%;aspect-ratio:1;display:grid;place-items:center;border:1px solid #365360;border-radius:50%;background:radial-gradient(circle,#1c675e73,transparent 70%)}
+figure img{width:78%;aspect-ratio:1;object-fit:cover;object-position:50% 32%;border-radius:50%;border:5px solid var(--bg);outline:1px solid #63e4d5}
+figure:before,figure:after{content:'';display:block;position:absolute;inset:4%;border:1px dashed #49807e;border-radius:50%;z-index:0}
+figure:after{inset:0;border:none;background:radial-gradient(circle at 20% 10%,#64f2d4 1.2%,transparent 1.5%),radial-gradient(circle at 90% 80%,#64f2d4 1.1%,transparent 1.4%),radial-gradient(circle at 4% 70%,#64f2d4 .8%,transparent 1.1%);filter:drop-shadow(0 0 6px #35e5c6)}
+.projects{border:0;display:grid;gap:12px}
+.projects details,.ai-card{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.projects summary{padding:22px 24px;font-size:21px}
+.projects summary:after{border-radius:6px}
+.projects ul{padding-left:44px}
+.ai-card svg{background:#173a40;padding:8px;width:44px;height:44px;border-radius:8px}
+#experience article{position:relative;border-left:1px solid var(--line);padding:0 0 32px 26px;margin:0}
+#experience article:before{content:'';position:absolute;left:-5px;top:9px;background:var(--accent);width:9px;height:9px;border-radius:50%}
+@media(max-width:800px){figure{width:min(86%,320px);margin:0 auto}.hero{padding:45px 0}.hero:before{mask-image:radial-gradient(ellipse 68% 40% at 50% 75%,black,transparent)}h1{font-size:clamp(48px,13vw,80px)}.projects summary{padding:16px;font-size:19px}.projects ul{padding-left:32px}}
+}
+</style>
+<header><a class="brand" href="#">ThaoNTT</a><nav><a href="#work">Projects</a><a href="#sample">AI skills</a><a href="#experience">Experience</a></nav><a class="btn" href="Thao-Senior-IT-BA-Midnight.pdf" download>Download CV <span>↓</span></a></header>
+<main>
+<section class="hero"><div><div class="label">Senior IT Business Analyst</div>
+<h1>Nguyen Thi<br class="screen"> <em>Thu Thao</em></h1>
+<div class="print">Binh Duong, Vietnam &nbsp; | &nbsp; 0914588981 &nbsp; | &nbsp; thaontt.it@gmail.com</div>
+<p class="intro">I turn distribution workflows into software that sales teams use in the field. My work spans multi-tenant DMS products, ERP integrations and AI-assisted prototyping.</p>
+<div class="actions"><a class="btn fill" href="#work">View projects <span>↓</span></a><a class="btn" href="mailto:thaontt.it@gmail.com">Email me <span>↗</span></a></div></div>
+<figure><img src="portrait.png" alt="Nguyen Thi Thu Thao"><svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="59" fill="#802e40"/><path id="ring" fill="none" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1 -86 0"/><text fill="#fff3db" font-family="Arial" font-size="10" letter-spacing="2"><textPath href="#ring" textLength="268">BUSINESS ANALYSIS • VIETNAM • </textPath></text><path fill="#eed2a0" d="M60 25Q63 57 91 60Q63 63 60 95Q57 63 29 60Q57 57 60 25"/></svg></figure></section>
+<section id="work" aria-labelledby="projects-title">
+<div class="label">Portfolio</div>
+<h2 id="projects-title">Projects <em>&amp; Contributions</em></h2>
+<p class="project-intro">I’ve worked across the full lifecycle of distributor management systems (DMS), from mapping how sales teams work and designing ERP integrations to training end users and supporting them after launch.</p>
+<div class="projects">
+<details>
+<summary><span>Multi-tenant DMS Platform<small>SaaS product delivery, web and mobile workflows, and ERP integration</small></span></summary>
+<ul>
+<li>Coordinated the functional team from requirements through user acceptance testing and release as an internal distributor management system (DMS) became a commercial SaaS product.</li>
+<li>Defined route planning and permissions for web administrators and mapped how sales reps prepare for visits, register displays and capture orders on mobile.</li>
+<li>Created sequence diagrams and JSON mappings for customer records, orders, prices and discounts exchanged between DMS and ERP.</li>
+<li>Specified validation and error handling for tax code checks and electronic invoicing.</li>
+<li>Traced change requests across modules and resolved scope questions with business, design and engineering teams before release.</li>
+</ul>
+</details>
+<details>
+<summary><span>DMS Rollout &amp; End-User Training<small>Sales processes, system integration planning and support after launch</small></span></summary>
+<ul>
+<li>Compared distributor practices with company policy and translated sales, promotion, budget and point-of-sale material requirements into wireframes and specifications.</li>
+<li>Proposed data synchronization models connecting the DMS with ERP, CRM and E-Office.</li>
+<li>Worked with developers and business users to verify sales workflows during user acceptance testing.</li>
+<li>Wrote user guides, trained sales representatives online and in person, and helped them resolve issues after go-live.</li>
+</ul>
+</details>
+<details>
+<summary><span>E-Office &amp; CRM Implementations<small>Requirements traceability, acceptance testing and user guides</small></span></summary>
+<ul>
+<li>Standardized how business and technical teams tracked requirements and documented user acceptance tests.</li>
+<li>Created a consistent format for E-Office and CRM user manuals.</li>
+</ul>
+</details>
+<details>
+<summary><span>CRM Consulting &amp; Releases<small>Solution proposals, change requests and release verification</small></span></summary>
+<ul>
+<li>Advised clients on CRM solutions and prepared proposals and quotations.</li>
+<li>Managed change requests and verified features against agreed requirements before release.</li>
+</ul>
+</details>
+</div>
+</section>
+<section id="sample" aria-labelledby="ai-title">
+<div class="label">AI-enhanced business analysis</div>
+<h2 id="ai-title">How I work <em>with AI.</em></h2>
+<p>I use AI to explore options and draft solutions. I take responsibility for the business rules and decisions.</p>
+<div class="ai-grid">
+<div class="ai-card"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3a7 7 0 1 0 .01 0M15 15l6 6M7 10h6M10 7v6"/></svg><h3>Requirement Intelligence</h3><p>Turn stakeholder notes into clear business rules and flag assumptions to confirm with the team.</p></div>
+<div class="ai-card"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg><h3>Rapid Prototyping &amp; Vibe Coding</h3><p>Build interactive HTML and Tailwind prototypes so users can try a workflow before development.</p></div>
+<div class="ai-card"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h6"/></svg><h3>AI-Assisted Documentation</h3><p>Draft specifications, user stories and acceptance criteria from agreed business rules.</p></div>
+<div class="ai-card"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4M5 16v-4h14v4"/></svg><h3>Business Logic &amp; Impact Analysis</h3><p>Trace a proposed change across web, mobile and ERP workflows to find conflicting rules.</p></div>
+<div class="ai-card"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-4-4M21 17H3l4 4M21 7l-4 4M3 17l4-4"/></svg><h3>System Design &amp; Integration</h3><p>Map how orders and customer records move between systems, including what happens when a sync fails.</p></div>
+<div class="ai-card"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v6q0 6-9 10Q3 18 3 12V6zM8 12l3 3 5-6"/></svg><h3>AI Validation &amp; Human Judgment</h3><p>Check AI suggestions against business policy and bring unresolved decisions back to stakeholders.</p></div>
+</div>
+<details><summary class="btn"><span class="more">More →</span><span class="less">Show less ↑</span></summary>
+<h3>All AI skills</h3><ul class="ai-list">
+<li><strong>AI-Assisted Requirement Analysis</strong><p>Separate confirmed needs from assumptions and prepare follow-up questions.</p></li>
+<li><strong>Rapid Prototyping &amp; Vibe Coding</strong><p>Turn a process description into clickable screens and refine them with user feedback.</p></li>
+<li><strong>Intelligent Documentation</strong><p>Keep terminology consistent across requirements, specifications and user guides.</p></li>
+<li><strong>Business Logic Validation</strong><p>Check exceptions, conflicting rules and alternative paths through a workflow.</p></li>
+<li><strong>AI-Assisted Impact Analysis</strong><p>Identify affected roles, modules and data before agreeing on the scope of a change.</p></li>
+<li><strong>System Modeling &amp; Integration</strong><p>Draft BPMN flows, sequence diagrams and API field mappings.</p></li>
+<li><strong>Test Scenario &amp; UAT Design</strong><p>Translate acceptance criteria into test cases for normal use, invalid inputs and boundary conditions.</p></li>
+<li><strong>Data Analysis &amp; SQL Assistance</strong><p>Draft SQL queries to investigate discrepancies and verify results against source records.</p></li>
+<li><strong>Prompt Engineering &amp; Context Management</strong><p>Specify the business context, constraints and expected output before refining a prompt.</p></li>
+<li><strong>AI Workflow Automation</strong><p>Use repeatable steps to turn meeting notes into draft requirements and action items.</p></li>
+<li><strong>AI Output Validation &amp; Governance</strong><p>Remove sensitive details from inputs and verify generated content against approved sources.</p></li>
+<li><strong>Continuous Learning &amp; AI Adoption</strong><p>Compare tools on the same analysis task and assess how much correction each output needs.</p></li>
+</ul></details></section>
+<section class="split" id="experience"><div><div class="label">Experience</div><h2>Career <em>history.</em></h2></div><div>
+<article><small>Nov 2024 – Present</small><h3>Senior IT Business Analyst · Finviet</h3><p>Coordinated the functional team across web and mobile from requirements to release as Finviet adapted its internal DMS for multi-tenant SaaS customers.</p><p>Analyzed the impact of change requests on related modules and release scope. Authored BRDs and SRS documents for routes, orders, permissions and trade programs.</p><p>Mapped DMS–ERP data exchanges using REST APIs, JSON and sequence diagrams. Specified validation and error handling for tax code and e-invoicing services.</p><p>Used generative AI to draft specifications and build HTML/Tailwind prototypes for requirements discussions.</p></article>
+<article><small>Jan 2022 – Oct 2024</small><h3>Business Analyst · TTC Group – MSM</h3><p>Conducted fit-gap analysis for distributor operations. Designed DMS workflows for promotions, budgets, sales and point-of-sale materials across web and mobile.</p><p>Proposed data synchronization models for ERP, CRM and E-Office. Supported UAT, trained sales representatives and provided post-launch support.</p></article>
+<article><small>2021 – 2022</small><h3>Functional Consultant · VNTT Solution</h3><p>Standardized requirements traceability, user guides and UAT protocols for CRM and E-Office projects.</p></article>
+<article><small>2018 – 2021</small><h3>Consultant · Online CRM / CloudGO</h3><p>Prepared CRM proposals and quotations, managed change requests and verified features before release.</p></article></div></section>
+<section class="split" id="skills"><div><div class="label">Skills &amp; tools</div></div>
+<div class="skill-set">
+<p><b>Business analysis</b> · Requirements elicitation, fit-gap analysis, BPMN, UML, user stories, acceptance criteria, Agile/Scrum and release planning</p>
+<div class="label">Selected tools by task</div>
+<p><b>AI-assisted analysis &amp; writing</b> · ChatGPT, Claude, Gemini</p>
+<p><b>Interactive prototyping</b> · VS Code, Antigravity, Codex, HTML, Tailwind CSS</p>
+<p><b>Wireframes &amp; process diagrams</b> · Figma, Visily, Balsamiq, Miro, draw.io</p>
+<p><b>API testing &amp; data checks</b> · Postman, SQL</p>
+<p><b>Delivery &amp; documentation</b> · Jira, Confluence</p>
+</div></section>
+<section class="split"><div><div class="label">Education &amp; recognition</div></div><div><small>2013 – 2017</small><h3>University of Information Technology · VNU-HCM</h3>Bachelor of Information Systems (E-Commerce) · GPA 3.4/4.0<br>Fundamentals of Business Analysis (BAC), 2023<br>Luong Van Can Talent Scholarship &amp; Advanced Youth Certificate of Merit, 2015</div></section>
+</main><footer><div class="brand">ThaoNTT</div><div class="contacts"><a href="mailto:thaontt.it@gmail.com">thaontt.it@gmail.com ↗</a><a href="tel:+84914588981">0914588981</a>Binh Duong, Vietnam</div></footer>
+</html>
+
+
