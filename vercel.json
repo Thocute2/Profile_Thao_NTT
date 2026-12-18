@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/classic.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/classic.html"
+    }
+  ]
+}
