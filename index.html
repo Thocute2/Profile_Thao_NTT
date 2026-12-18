@@ -52,8 +52,16 @@
 .skill-set .label{margin:22px 0 12px}
 .skill-set .label:before{display:none}
 @media print{.skill-set p,.skill-set .label{margin:2pt 0}}
+@media screen{
+header .theme-link{display:inline-flex;align-items:center;gap:6px;color:var(--wine);white-space:nowrap;font-size:14px;font-weight:600;padding:8px 0}
+.theme-link:hover{text-decoration:underline}
+.theme-link svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round}
+@media(min-width:801px){header{gap:15px}header nav{margin:auto;gap:clamp(14px,2vw,30px)}header .btn{gap:8px;padding-inline:14px}}
+@media(max-width:800px){header .theme-link{font-size:13px}header .btn{padding-inline:9px}}
+@media(max-width:435px){header .theme-link span{display:none}header .theme-link{width:34px;justify-content:center}header{gap:4px}header .brand{font-size:22px}}
+}
 </style>
-<header><a class="brand" href="#">ThaoNTT</a><nav><a href="#work">Projects</a><a href="#sample">AI skills</a><a href="#experience">Experience</a></nav><a class="btn" href="Thao-Senior-IT-BA-Classic.pdf" download>Download CV <span>↓</span></a></header>
+<header><a class="brand" href="#">ThaoNTT</a><nav><a href="#work">Projects</a><a href="#sample">AI skills</a><a href="#experience">Experience</a></nav><a class="theme-link" href="midnight.html" title="Switch to Midnight" aria-label="Switch to Midnight theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg><span>Midnight</span></a><a class="btn" href="Thao-Senior-IT-BA-Classic.pdf" download>Download CV <span>↓</span></a></header>
 <main>
 <section class="hero"><div><div class="label">Senior IT Business Analyst</div>
 <h1>Nguyen Thi<br class="screen"> <em>Thu Thao</em></h1>
@@ -145,6 +153,15 @@
 </div></section>
 <section class="split"><div><div class="label">Education &amp; recognition</div></div><div><small>2013 – 2017</small><h3>University of Information Technology · VNU-HCM</h3>Bachelor of Information Systems (E-Commerce) · GPA 3.4/4.0<br>Fundamentals of Business Analysis (BAC), 2023<br>Luong Van Can Talent Scholarship &amp; Advanced Youth Certificate of Merit, 2015</div></section>
 </main><footer><div class="brand">ThaoNTT</div><div class="contacts"><a href="mailto:thaontt.it@gmail.com">thaontt.it@gmail.com ↗</a><a href="tel:+84914588981">0914588981</a>Binh Duong, Vietnam</div></footer>
+<script>
+const themeLink = document.querySelector('.theme-link');
+const target = themeLink.getAttribute('href');
+function updateThemeLink(){
+  themeLink.setAttribute('href', target + location.hash);
+}
+updateThemeLink();
+window.addEventListener('hashchange', updateThemeLink);
+</script>
 </html>
 
 

@@ -99,8 +99,16 @@ figure:after{inset:0;border:none;background:radial-gradient(circle at 20% 10%,#6
 #experience article:before{content:'';position:absolute;left:-5px;top:9px;background:var(--accent);width:9px;height:9px;border-radius:50%}
 @media(max-width:800px){figure{width:min(86%,320px);margin:0 auto}.hero{padding:45px 0}.hero:before{mask-image:radial-gradient(ellipse 68% 40% at 50% 75%,black,transparent)}h1{font-size:clamp(48px,13vw,80px)}.projects summary{padding:16px;font-size:19px}.projects ul{padding-left:32px}}
 }
+@media screen{
+header .theme-link{display:inline-flex;align-items:center;gap:6px;color:var(--wine);white-space:nowrap;font-size:14px;font-weight:600;padding:8px 0}
+.theme-link:hover{text-decoration:underline}
+.theme-link svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round}
+@media(min-width:801px){header{gap:15px}header nav{margin:auto;gap:clamp(14px,2vw,30px)}header .btn{gap:8px;padding-inline:14px}}
+@media(max-width:800px){header .theme-link{font-size:13px}header .btn{padding-inline:9px}}
+@media(max-width:435px){header .theme-link span{display:none}header .theme-link{width:34px;justify-content:center}header{gap:4px}header .brand{font-size:22px}}
+}
 </style>
-<header><a class="brand" href="#">ThaoNTT</a><nav><a href="#work">Projects</a><a href="#sample">AI skills</a><a href="#experience">Experience</a></nav><a class="btn" href="Thao-Senior-IT-BA-Midnight.pdf" download>Download CV <span>↓</span></a></header>
+<header><a class="brand" href="#">ThaoNTT</a><nav><a href="#work">Projects</a><a href="#sample">AI skills</a><a href="#experience">Experience</a></nav><a class="theme-link" href="index.html" title="Switch to Classic" aria-label="Switch to Classic theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Classic</span></a><a class="btn" href="Thao-Senior-IT-BA-Midnight.pdf" download>Download CV <span>↓</span></a></header>
 <main>
 <section class="hero"><div><div class="label">Senior IT Business Analyst</div>
 <h1>Nguyen Thi<br class="screen"> <em>Thu Thao</em></h1>
@@ -192,6 +200,15 @@ figure:after{inset:0;border:none;background:radial-gradient(circle at 20% 10%,#6
 </div></section>
 <section class="split"><div><div class="label">Education &amp; recognition</div></div><div><small>2013 – 2017</small><h3>University of Information Technology · VNU-HCM</h3>Bachelor of Information Systems (E-Commerce) · GPA 3.4/4.0<br>Fundamentals of Business Analysis (BAC), 2023<br>Luong Van Can Talent Scholarship &amp; Advanced Youth Certificate of Merit, 2015</div></section>
 </main><footer><div class="brand">ThaoNTT</div><div class="contacts"><a href="mailto:thaontt.it@gmail.com">thaontt.it@gmail.com ↗</a><a href="tel:+84914588981">0914588981</a>Binh Duong, Vietnam</div></footer>
+<script>
+const themeLink = document.querySelector('.theme-link');
+const target = themeLink.getAttribute('href');
+function updateThemeLink(){
+  themeLink.setAttribute('href', target + location.hash);
+}
+updateThemeLink();
+window.addEventListener('hashchange', updateThemeLink);
+</script>
 </html>
 
 
